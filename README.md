@@ -13,7 +13,7 @@ Soy estudiante avanzada de Ingeniería en Sistemas en UTN.BA (5º año), con só
 - APIs: conocimientos básicos de REST :contentReference[oaicite:7]{index=7}
 - Inglés: B2 (FCE) :contentReference[oaicite:8]{index=8}
 
-## Proyectos destacados
+
 
 ## Proyectos destacados
 
