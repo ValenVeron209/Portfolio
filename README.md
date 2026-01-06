@@ -40,6 +40,7 @@ Soy estudiante avanzada de Ingeniería en Sistemas en UTN.BA (5º año), con só
 
 ### 2) Marketplace — Rediseño de BD + Migración + Modelo BI (SQL Server)
 **Repositorio:** https://github.com/santi-p98g/GODD
+
 **Qué es:** Simulación de implementación de un nuevo sistema de marketplace (publicaciones, ventas, pagos, envíos y facturación), incluyendo:
 1) **Modelo transaccional** (normalizado) + **migración** desde una tabla maestra desorganizada  
 2) **Modelo de BI** (dimensional) + vistas/indicadores para tablero gerencial
